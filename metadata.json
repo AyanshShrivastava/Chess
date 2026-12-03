@@ -1,0 +1,6 @@
+{
+  "name": "Stockfish 2.0",
+  "description": "A grandmaster-strength TypeScript chess engine and interactive game theory workbench featuring full FIDE rules, alpha-beta pruning, null-move search, LMR, quiescence search, and live search telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
